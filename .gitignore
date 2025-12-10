@@ -1,0 +1,13 @@
+imdb-data/
+*.tsv.gz
+*.tsv
+
+imdb-results/
+
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+venv/
+.venv/
